@@ -61,6 +61,12 @@
   resolve, no duplicate ids, JSON-LD parses, I18N key parity, every `?service=` resolves.
   *Done when:* it runs clean on `main` and fails on a deliberately broken link.
 
+- [ ] **1.14 Unstyled WhatsApp link after the footer on 24 pages.** Service, blog, gallery,
+  careers, book and treatments pages end with `<a class="fab" href="https://wa.me/8801706516868">`,
+  but no `.fab` rule exists, so it shows as a bare icon on a white strip under the footer. Style
+  it as a floating button (clear of the footer credit) or remove it. Found 2026-12-04.
+- [x] **1.13 Developer credit in the footer** (Future Stack Solutions, own WhatsApp link, both
+  languages, every public page). Done 2026-12-04.
 - [x] **1.12 Editor: stale drafts and the photo list.** A draft saved on a device used to load
   over newer live content and could be published back; now drafts carry their base and the
   editor pauses publishing on a mismatch. The draft also never held `photos`, so a publish would

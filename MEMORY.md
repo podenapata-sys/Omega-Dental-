@@ -21,6 +21,14 @@
 
 ## Decisions (with reasons)
 
+- **2026-12-04** — **Developer credit in every footer**, under the copyright: "Website & clinic
+  system by Future Stack Solutions — want one for your clinic? WhatsApp us" (Bangla equivalent).
+  Built by `legal.js` like the legal links, so all 28 public pages get it and the BN/EN toggle
+  switches the text and the pre-filled message. It links to the developer's own WhatsApp
+  (`wa.me/8801632932249`); every clinic contact button still goes to 01706-516868. It is faded
+  with colour alpha rather than `opacity`, so the link can brighten on hover. On phones the
+  footer gets 144px of bottom space on index and book, so the line clears the WhatsApp bubble
+  and the back-to-top button. `styles.css?v=20261204a`, `legal.js?v=4`.
 - **2026-11-19** — "Painless Extraction & Surgery" headline price ৳5,000–10,000 (was ৳5,000–8,000),
   from the owner's marked-up screenshot of the live page. Changed in `content.js` (service `pr`);
   `sync-prices.js` carried it to the extraction page and the treatments card; `content.js?v=6`.
