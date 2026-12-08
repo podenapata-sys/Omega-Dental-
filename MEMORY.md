@@ -21,6 +21,9 @@
 
 ## Decisions (with reasons)
 
+- **2026-12-08** — Price calculator: "No. of Teeth / Units" now goes to **32** (was 20), a full
+  adult set, at the owner's request. Totals scale as before (Zirconia crown × 32 =
+  ৳3,84,000–4,80,000). `app.js?v=20261208a` on index and book.
 - **2026-12-04** — **Developer credit in every footer**, under the copyright: "Website & clinic
   system by Future Stack Solutions — want one for your clinic? WhatsApp us" (Bangla equivalent).
   Built by `legal.js` like the legal links, so all 28 public pages get it and the BN/EN toggle

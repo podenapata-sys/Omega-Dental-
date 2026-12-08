@@ -65,6 +65,7 @@
   careers, book and treatments pages end with `<a class="fab" href="https://wa.me/8801706516868">`,
   but no `.fab` rule exists, so it shows as a bare icon on a white strip under the footer. Style
   it as a floating button (clear of the footer credit) or remove it. Found 2026-12-04.
+- [x] **1.15 Calculator units up to 32** (was 20). Done 2026-12-08.
 - [x] **1.13 Developer credit in the footer** (Future Stack Solutions, own WhatsApp link, both
   languages, every public page). Done 2026-12-04.
 - [x] **1.12 Editor: stale drafts and the photo list.** A draft saved on a device used to load
